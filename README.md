@@ -55,6 +55,10 @@ ${\color{#B8C64D}⸝}$
   <a
     href="https://github.com/Pt-hall-of-fans">pt-hall-of-fans
   </a>
+          ${\color{#B8C64D}⸝}$
+  <a
+    href="https://github.com/juminotown">juminotown
+  </a>
 </br>
 
 ཐི ₍^.ˬˬ.^₎ ཋྀ
