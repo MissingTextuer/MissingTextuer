@@ -63,6 +63,10 @@ ${\color{#B8C64D}⸝}$
   <a
     href="https://github.com/PT-OF-CHRISTMAS">PT-OF-CHRISTMAS
   </a>
+              ${\color{#B8C64D}⸝}$
+  <a
+    href="https://github.com/pt-fandom">pt-fandom
+  </a>
 </br>
 
 ཐི ₍^.ˬˬ.^₎ ཋྀ
